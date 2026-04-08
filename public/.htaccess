@@ -1,0 +1,6 @@
+# Apache: correct MIME for JS modules (avoids application/octet-stream)
+<IfModule mod_mime.c>
+  AddType application/javascript .js
+  AddType application/javascript .mjs
+  AddType application/json .json
+</IfModule>
