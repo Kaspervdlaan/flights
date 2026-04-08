@@ -1,0 +1,19 @@
+# Netlify must serve the Vite *build output* (compiled JS), not the repo root.
+# If publish is "." the browser loads /src/main.tsx as a raw file → MIME error.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[headers]]
+  for = "/assets/*.js"
+  [headers.values]
+    Content-Type = "application/javascript; charset=utf-8"
+
+[[headers]]
+  for = "/assets/*.mjs"
+  [headers.values]
+    Content-Type = "application/javascript; charset=utf-8"
