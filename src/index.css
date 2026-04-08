@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Light: warm brown / stone surfaces */
+  --color-surface: #f5f0eb;
+  --color-surface-secondary: #faf7f4;
+  --color-surface-tertiary: #e8e2dc;
+  --color-text-primary: #1c1917;
+  --color-text-secondary: #57534e;
+  --color-text-tertiary: #78716c;
+  --color-border: #d6d3d1;
+  /* UI chrome: warm amber (buttons, focus, edit actions) */
+  --color-accent: #b45309;
+  --color-accent-hover: #92400e;
+  /* Map routes & airport markers only */
+  --color-flight: #047857;
+  --color-flight-ring: #ffffff;
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-map-ocean: #e7e2dc;
+}
+
+.dark {
+  /* Dark: deep warm brown-gray */
+  --color-surface: #1c1816;
+  --color-surface-secondary: #292524;
+  --color-surface-tertiary: #3f3a36;
+  --color-text-primary: #fafaf9;
+  --color-text-secondary: #a8a29e;
+  --color-text-tertiary: #78716c;
+  --color-border: #44403c;
+  --color-accent: #d97706;
+  --color-accent-hover: #fbbf24;
+  --color-flight: #34d399;
+  --color-flight-ring: #fafaf9;
+  --color-danger: #f87171;
+  --color-danger-hover: #fca5a5;
+  --color-map-ocean: #231f1d;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
